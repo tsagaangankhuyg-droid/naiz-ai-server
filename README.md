@@ -1,1 +1,0 @@
-# naiz-ai-server
